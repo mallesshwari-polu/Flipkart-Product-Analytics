@@ -21,3 +21,12 @@ An end-to-end Data Analytics and Business Intelligence project analyzing 100,000
 2. **Database Setup:** Create a MySQL database named `flipkart`, load the `*_cleaned.csv` tables via `1_data_cleaning_eda.ipynb`, and run queries from `02_business_analysis.sql`.
 3. **Launch Streamlit Web App:** Update your MySQL password in `app.py` and run `python -m streamlit run app.py`.
 4. **Open Power BI Report:** Open `Flikart_Analytics_Bi dashboard.pbix` in Power BI Desktop.
+
+## 📸 Dashboard Previews
+
+### Power BI Executive Dashboard
+<img width="955" height="532" alt="image" src="https://github.com/user-attachments/assets/ad8d4f20-fde6-44d9-81f0-d8f14048ed14" />
+
+### Streamlit web Dashboard
+<img width="1915" height="962" alt="image" src="https://github.com/user-attachments/assets/90d00b57-fe55-49b7-914e-188b5dba6e80" />
+
